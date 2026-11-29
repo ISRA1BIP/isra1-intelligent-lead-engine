@@ -98,6 +98,39 @@ designed to improve business efficiency and growth.
 
 ---
 
+
+
+
+## Purchase Standard Edition
+
+### ISRA1 Intelligent Lead Engine™
+
+**Version:** 1.0.0  
+**Price:** $49.00 USD — One-time purchase  
+**Product SKU:** ISRA1-WF-001-STD
+
+### What's Included
+
+- ISRA1 Intelligent Lead Engine WPCode source code
+- Customer installation and configuration guide
+- Automated lead scoring and priority classification
+- Private WordPress lead management dashboard
+- Software license and usage terms
+
+### Secure Purchase
+
+[![Purchase Standard Edition](https://img.shields.io/badge/Purchase_Standard_Edition-$49.00-gold?style=for-the-badge)](https://square.link/u/SoFrH5gP)
+
+Payments are securely processed by Square.
+
+Software is delivered manually after payment verification.
+
+Developed by Israel AI Cloud  
+I9F Modern Services LLC
+
+Official Website: https://www.isra1.com
+
+
 **ISRA1 AI CLOUD**
 
 Build. Automate. Deploy. Scale.
