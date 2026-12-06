@@ -1,138 +1,124 @@
+# ISRA1 Intelligent Lead Engine™ — Standard Edition v1.0.1
 
-# ISRA1 Intelligent Lead Engine™
+**Capture. Qualify. Convert.**
 
-### Capture. Qualify. Convert.
-
-![Version](https://img.shields.io/badge/Version-1.0.0-gold)
+![Version](https://img.shields.io/badge/Version-1.0.1-gold)
 ![Platform](https://img.shields.io/badge/Platform-WordPress-blue)
 ![Engine](https://img.shields.io/badge/Engine-WPCode-black)
-![Language](https://img.shields.io/badge/Language-PHP-purple)
+![PHP](https://img.shields.io/badge/PHP-8.3-purple)
+![License](https://img.shields.io/badge/License-GPL--2.0--or--later-green)
 
 Developed by **Israel AI Cloud | I9F Modern Services LLC**
 
-## Overview
+---
 
-ISRA1 Intelligent Lead Engine is a business automation
-solution designed to transform ordinary website inquiries
-into structured, qualified business opportunities.
+## Product Overview
 
-Built for WordPress using WPCode, the engine simplifies
-lead capture, prospect qualification and business lead
-management without requiring additional infrastructure.
+ISRA1 Intelligent Lead Engine™ transforms ordinary website inquiries into structured, qualified business opportunities through intelligent lead capture, automated rule-based scoring, and priority classification.
 
-## Core Features
+Designed for WordPress websites using WPCode, the Standard Edition provides a private lead management solution without requiring additional cloud infrastructure.
 
-- Professional responsive lead capture form
-- Automated lead scoring from 0 to 100
-- Intelligent lead priority classification
-- Private WordPress lead management dashboard
-- Server-side input validation
-- Basic spam and duplicate submission protection
-- Email notifications
-- Customer consent timestamp recording
-- Simple WPCode installation
+## Product Features
 
-## How It Works
+- Professional, responsive business inquiry form.
+- Automated lead scoring from 0 to 100.
+- High, Medium, and Low priority classification.
+- Private WordPress lead management dashboard.
+- Automated administrator email notifications.
+- Customer consent recording.
+- Database-backed duplicate submission protection.
+- Per-IP rate limiting.
+- Security nonce and input validation.
+- Honeypot spam protection.
+- Optional Cloudflare Turnstile integration, disabled by default and requiring separate validation.
 
-1. A prospective customer submits a business inquiry.
-2. The engine validates the submitted information.
-3. The scoring engine evaluates the opportunity.
-4. The lead receives a priority classification.
-5. The lead is stored in the WordPress dashboard.
-6. An email notification is initiated.
+## Security and Validation
 
-## Target Industries
+The following controls have passed our documented staging tests:
 
-- Construction
-- Real Estate
-- Logistics
-- Retail
-- Professional Services
-- Technology and Consulting
-- Small and Medium-Sized Businesses
+- PHP 8.3.37 syntax validation.
+- SHA-256 package integrity verification.
+- Invalid submission rejection.
+- Sequential and concurrent duplicate protection.
+- Rate-limit enforcement.
+- Private lead record storage.
+- Unauthenticated access protection.
+- Subscriber authorization protection.
+- Administrator email delivery.
 
-## Product Editions
+These results apply to the tested scenarios and do not constitute an independent security certification.
 
-| Edition | Price | Availability |
-|---|---:|---|
-| Standard | $49 USD | Coming soon |
-| Professional | $99 USD | In development |
+## Product Information
 
-The Professional Edition is planned to include direct
-Zoho CRM integration.
+| Specification | Details |
+|---|---|
+| Product | ISRA1 Intelligent Lead Engine™ |
+| Edition | Standard |
+| Version | 1.0.1 |
+| SKU | ISRA1-WF-001-STD |
+| Platform | WordPress |
+| Engine | WPCode |
+| PHP Target | 8.3 |
+| License | GPL-2.0-or-later |
+| Publisher | I9F Modern Services LLC |
+| Price | $49.00 USD |
 
-## Installation Requirements
+## System Requirements
 
 - WordPress
 - WPCode
-- Compatible PHP environment
-- WordPress administrator access
+- PHP 8.3
+- HTTPS
+- Supported MySQL or MariaDB database
+- Working WordPress Cron
+- Functioning WordPress email transport
 
-No additional cloud infrastructure is required
-for the Standard Edition.
+## Installation
 
-## Live Demonstration
+The customer distribution package includes source code, installation instructions, troubleshooting documentation, licensing information, and SHA-256 verification files.
 
-[View Intelligent Lead Capture](https://www.isra1.com/intelligent-lead-capture/)
+WordPress shortcode:
 
-## Purchase and Professional Services
+`[isra1_lead_engine]`
 
-Visit our official website for product availability,
-professional installation and business automation services.
-
-**Official Website:** https://www.isra1.com/
-
-## Development Status
-
-The core engine has demonstrated successful lead capture,
-automated scoring, priority classification and private
-WordPress record storage.
-
-Commercial distribution testing is in progress.
-
-## About Israel AI Cloud
-
-Israel AI Cloud develops intelligent business automation,
-cloud infrastructure and digital transformation solutions
-designed to improve business efficiency and growth.
+CRM integration is not included in the Standard Edition.
 
 ---
 
+## Purchase and Delivery
 
+### Standard Edition — $49.00 USD
 
+**One-time purchase directly from the publisher.**
 
-## Purchase Standard Edition
+[![Purchase Securely](https://img.shields.io/badge/PURCHASE_NOW-$49.00_USD-gold?style=for-the-badge)](https://square.link/u/SoFrH5gP)
 
-### ISRA1 Intelligent Lead Engine™
+Payments are processed securely through Square.
 
-**Version:** 1.0.0  
-**Price:** $49.00 USD — One-time purchase  
-**Product SKU:** ISRA1-WF-001-STD
+The customer installation package is delivered privately after successful payment verification.
 
-### What's Included
+This public GitHub repository contains product documentation, not the customer installation package.
 
-- ISRA1 Intelligent Lead Engine WPCode source code
-- Customer installation and configuration guide
-- Automated lead scoring and priority classification
-- Private WordPress lead management dashboard
-- Software license and usage terms
+Recipients retain their modification and redistribution rights under the GPL license.
 
-### Secure Purchase
+## Security Policy
 
-[![Purchase Standard Edition](https://img.shields.io/badge/Purchase_Standard_Edition-$49.00-gold?style=for-the-badge)](https://square.link/u/SoFrH5gP)
+Please review our [Security Policy](SECURITY.md) for vulnerability reporting and supported software versions.
 
-Payments are securely processed by Square.
+## Official Website and Contact
 
-Software is delivered manually after payment verification.
+**Company:** I9F Modern Services LLC
 
-Developed by Israel AI Cloud  
-I9F Modern Services LLC
+**Platform:** Israel AI Cloud / ISRA1 Business Intelligence Platform™
 
-Official Website: https://www.isra1.com
+**Website:** https://www.isra1.com/
 
+**Corporate Email:** israel@isra1.com
 
-**ISRA1 AI CLOUD**
+---
 
-Build. Automate. Deploy. Scale.
+## ISRA1 AI CLOUD
 
-Copyright 2026 I9F Modern Services LLC.
+**Build. Automate. Deploy. Scale.**
+
+Copyright © 2026 I9F Modern Services LLC.
